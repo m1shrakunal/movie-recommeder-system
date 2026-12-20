@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 355" width="1200" height="355" role="img" aria-label="End-to-End ML Workflow Architecture">
+  <title>End-to-End ML Workflow Architecture</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1b1433"/>
+    </linearGradient>
+    <linearGradient id="accentCrimson" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="accentWarm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="55%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="accentSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="accentEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="accentIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="glowCrimson" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="353.5" rx="18"/>
+    </clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="355" fill="url(#bgGrad)"/>
+    
+    <circle cx="150" cy="80" r="220" fill="url(#glowIndigo)"/>
+    <circle cx="1060" cy="240" r="220" fill="url(#glowCrimson)"/>
+
+    <!-- Header -->
+    <text x="40" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">End-to-End Architecture &amp; ML Pipeline</text>
+    <text x="40" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8">Decoupled offline model build in Jupyter Notebook + instant precomputed serving in Streamlit</text>
+
+    <!-- Phase labels -->
+    <rect x="52" y="73" width="332" height="21" rx="10.5" fill="#1e293b"/>
+    <text x="64" y="87" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#93c5fd">PHASE 1  &#xB7;  OFFLINE TRAINING (Recommanded_system.ipynb)</text>
+    <rect x="52" y="100" width="162" height="74" rx="12" fill="#131c31" stroke="#818cf8" stroke-opacity="0.72" stroke-width="1.5"/><rect x="66" y="100" width="134" height="3.5" rx="2" fill="#818cf8"/><text x="133.0" y="129" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">TMDB 5000</text><text x="133.0" y="148" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#cbd5e1">2 Raw CSVs</text><text x="133.0" y="165" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#818cf8">4,809 merged</text><line x1="217" y1="137.0" x2="231" y2="137.0" stroke="#64748b" stroke-width="2"/><polygon points="230,132.0 237,137.0 230,142.0" fill="#94a3b8"/><rect x="239" y="100" width="162" height="74" rx="12" fill="#131c31" stroke="#38bdf8" stroke-opacity="0.72" stroke-width="1.5"/><rect x="253" y="100" width="134" height="3.5" rx="2" fill="#38bdf8"/><text x="320.0" y="129" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">Data Cleaning</text><text x="320.0" y="148" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#cbd5e1">Merge &amp; Drop</text><text x="320.0" y="165" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#38bdf8">4,806 clean</text><line x1="404" y1="137.0" x2="418" y2="137.0" stroke="#64748b" stroke-width="2"/><polygon points="417,132.0 424,137.0 417,142.0" fill="#94a3b8"/><rect x="426" y="100" width="162" height="74" rx="12" fill="#131c31" stroke="#34d399" stroke-opacity="0.72" stroke-width="1.5"/><rect x="440" y="100" width="134" height="3.5" rx="2" fill="#34d399"/><text x="507.0" y="129" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">Feature Eng.</text><text x="507.0" y="148" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#cbd5e1">Genres · Cast</text><text x="507.0" y="165" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#34d399">Top-3 + Dir.</text><line x1="591" y1="137.0" x2="605" y2="137.0" stroke="#64748b" stroke-width="2"/><polygon points="604,132.0 611,137.0 604,142.0" fill="#94a3b8"/><rect x="613" y="100" width="162" height="74" rx="12" fill="#131c31" stroke="#fbbf24" stroke-opacity="0.72" stroke-width="1.5"/><rect x="627" y="100" width="134" height="3.5" rx="2" fill="#fbbf24"/><text x="694.0" y="129" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">NLP Prep</text><text x="694.0" y="148" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#cbd5e1">Lowercase</text><text x="694.0" y="165" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#fbbf24">Porter Stem</text><line x1="778" y1="137.0" x2="792" y2="137.0" stroke="#64748b" stroke-width="2"/><polygon points="791,132.0 798,137.0 791,142.0" fill="#94a3b8"/><rect x="800" y="100" width="162" height="74" rx="12" fill="#131c31" stroke="#fb923c" stroke-opacity="0.72" stroke-width="1.5"/><rect x="814" y="100" width="134" height="3.5" rx="2" fill="#fb923c"/><text x="881.0" y="129" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">Vectorize</text><text x="881.0" y="148" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#cbd5e1">CountVectorizer</text><text x="881.0" y="165" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#fb923c">5,000 feats</text><line x1="965" y1="137.0" x2="979" y2="137.0" stroke="#64748b" stroke-width="2"/><polygon points="978,132.0 985,137.0 978,142.0" fill="#94a3b8"/><rect x="987" y="100" width="162" height="74" rx="12" fill="#131c31" stroke="#f43f5e" stroke-opacity="0.72" stroke-width="1.5"/><rect x="1001" y="100" width="134" height="3.5" rx="2" fill="#f43f5e"/><text x="1068.0" y="129" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#f8fafc">Similarity</text><text x="1068.0" y="148" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#cbd5e1">Cosine Matrix</text><text x="1068.0" y="165" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#f43f5e">4,806 × 4,806</text>
+    
+    <line x1="1068" y1="175" x2="1068" y2="213" stroke="#f43f5e" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="1068" y1="213" x2="458" y2="213" stroke="#f43f5e" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="458" y1="213" x2="458" y2="245" stroke="#f43f5e" stroke-width="2"/>
+    <polygon points="453,243 458,251 463,243" fill="#f43f5e"/>
+    <rect x="615" y="198" width="338" height="28" rx="14" fill="#1f1224" stroke="#f43f5e" stroke-opacity="0.8" stroke-width="1.2"/>
+    <text x="784" y="216" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" font-weight="700" fill="#fda4af">movie_dict.pkl (2.22 MB) + similarity.pkl (184.78 MB)</text>
+    
+
+    <rect x="52" y="223" width="286" height="21" rx="10.5" fill="#1e293b"/>
+    <text x="64" y="237" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#6ee7b7">PHASE 2  &#xB7;  LIVE SERVING (app.py on Render)</text>
+    <rect x="52" y="252" width="242" height="74" rx="12" fill="#131c31" stroke="#38bdf8" stroke-opacity="0.72" stroke-width="1.5"/><rect x="52" y="268" width="4" height="42" rx="2" fill="#38bdf8"/><text x="70" y="279" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#f8fafc">Streamlit UI</text><text x="70" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#cbd5e1">Select Movie Title</text><text x="70" y="315" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#38bdf8">st.selectbox()</text><line x1="299" y1="289.0" x2="327" y2="289.0" stroke="#64748b" stroke-width="2"/><polygon points="326,284.0 333,289.0 326,294.0" fill="#94a3b8"/><rect x="337" y="252" width="242" height="74" rx="12" fill="#131c31" stroke="#f43f5e" stroke-opacity="0.72" stroke-width="1.5"/><rect x="337" y="268" width="4" height="42" rx="2" fill="#f43f5e"/><text x="355" y="279" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#f8fafc">Similarity Lookup</text><text x="355" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#cbd5e1">Sort Distances</text><text x="355" y="315" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#f43f5e">indices [1:6]</text><line x1="584" y1="289.0" x2="612" y2="289.0" stroke="#64748b" stroke-width="2"/><polygon points="611,284.0 618,289.0 611,294.0" fill="#94a3b8"/><rect x="622" y="252" width="242" height="74" rx="12" fill="#131c31" stroke="#fbbf24" stroke-opacity="0.72" stroke-width="1.5"/><rect x="622" y="268" width="4" height="42" rx="2" fill="#fbbf24"/><text x="640" y="279" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#f8fafc">OMDb API</text><text x="640" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#cbd5e1">Fetch Posters</text><text x="640" y="315" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#fbbf24">OMDB_API_KEY</text><line x1="869" y1="289.0" x2="897" y2="289.0" stroke="#64748b" stroke-width="2"/><polygon points="896,284.0 903,289.0 896,294.0" fill="#94a3b8"/><rect x="907" y="252" width="242" height="74" rx="12" fill="#131c31" stroke="#34d399" stroke-opacity="0.72" stroke-width="1.5"/><rect x="907" y="268" width="4" height="42" rx="2" fill="#34d399"/><text x="925" y="279" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#f8fafc">5-Column View</text><text x="925" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#cbd5e1">Render Top-5</text><text x="925" y="315" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#34d399">Live on Render</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="353.5" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 392" width="1200" height="392" role="img" aria-label="Git LFS Artifact Storage Breakdown">
+  <title>Git LFS Artifact Storage Breakdown</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1b1433"/>
+    </linearGradient>
+    <linearGradient id="accentCrimson" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="accentWarm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="55%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="accentSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="accentEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="accentIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="glowCrimson" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="390.5" rx="18"/>
+    </clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="392" fill="url(#bgGrad)"/>
+    
+    <circle cx="212" cy="212" r="185" fill="url(#glowCrimson)"/>
+    <circle cx="1050" cy="70" r="180" fill="url(#glowGold)"/>
+
+    <!-- Header -->
+    <text x="40" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">Git LFS Artifact &amp; Storage Breakdown</text>
+    <text x="40" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8">Exact byte sizes from Git LFS pointers tracked via .gitattributes (*.csv, *.pkl)</text>
+    <rect x="972" y="28" width="188" height="28" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="1066" y="46" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#fbbf24">Total: 232.74 MB</text>
+
+    <!-- Left Donut Card -->
+    <rect x="34" y="80" width="356" height="240" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#263348" stroke-width="1.2"/>
+    <text x="212" y="103" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" letter-spacing="1.0" fill="#cbd5e1">SHARE OF LFS STORAGE</text>
+    <circle cx="212" cy="212" r="86" fill="none" stroke="#1e293b" stroke-width="26"/>
+    <path d="M 213.50 126.01 A 86.00 86.00 0 1 1 128.86 190.00" fill="none" stroke="#f43f5e" stroke-width="26" stroke-linecap="butt"/><path d="M 129.68 187.12 A 86.00 86.00 0 0 1 192.30 128.29" fill="none" stroke="#fbbf24" stroke-width="26" stroke-linecap="butt"/><path d="M 195.24 127.65 A 86.00 86.00 0 0 1 205.36 126.26" fill="none" stroke="#38bdf8" stroke-width="26" stroke-linecap="butt"/><path d="M 208.36 126.08 A 86.00 86.00 0 0 1 210.50 126.01" fill="none" stroke="#34d399" stroke-width="26" stroke-linecap="butt"/>
+    <text x="212" y="206" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">232.74</text>
+    <text x="212" y="226" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#94a3b8">MB TOTAL</text>
+    <text x="212" y="242" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#64748b">221.95 MiB · 4 files</text>
+
+    <!-- Right Bars Card -->
+    <rect x="414" y="80" width="752" height="240" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#263348" stroke-width="1.2"/>
+    <text x="440" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" letter-spacing="1.0" fill="#cbd5e1">INDIVIDUAL ARTIFACT SIZE &amp; WEIGHT</text>
+    <rect x="440" y="126" width="12" height="12" rx="3" fill="#f43f5e"/><text x="465" y="136" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">similarity.pkl</text><text x="718" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#94a3b8">Precomputed 4,806×4,806 float64 matrix</text><rect x="465" y="145" width="470" height="14" rx="7" fill="#1e293b"/><rect x="465" y="145" width="373" height="14" rx="7" fill="url(#accentCrimson)"/><text x="1046" y="156" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#f8fafc">184.78 MB</text><text x="1136" y="156" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#f43f5e">79.4%</text><rect x="440" y="174" width="12" height="12" rx="3" fill="#fbbf24"/><text x="465" y="184" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">tmdb_5000_credits.csv</text><text x="718" y="184" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#94a3b8">Raw cast &amp; crew JSON metadata</text><rect x="465" y="193" width="470" height="14" rx="7" fill="#1e293b"/><rect x="465" y="193" width="80" height="14" rx="7" fill="url(#accentGold)"/><text x="1046" y="204" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#f8fafc">40.04 MB</text><text x="1136" y="204" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#fbbf24">17.2%</text><rect x="440" y="222" width="12" height="12" rx="3" fill="#38bdf8"/><text x="465" y="232" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">tmdb_5000_movies.csv</text><text x="718" y="232" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#94a3b8">Raw movie overviews, genres &amp; keywords</text><rect x="465" y="241" width="470" height="14" rx="7" fill="#1e293b"/><rect x="465" y="241" width="11" height="14" rx="7" fill="url(#accentSky)"/><text x="1046" y="252" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#f8fafc">5.70 MB</text><text x="1136" y="252" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">2.4%</text><rect x="440" y="270" width="12" height="12" rx="3" fill="#34d399"/><text x="465" y="280" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">movie_dict.pkl</text><text x="718" y="280" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#94a3b8">Serialized movie_id, title &amp; tags dict</text><rect x="465" y="289" width="470" height="14" rx="7" fill="#1e293b"/><rect x="465" y="289" width="8" height="14" rx="7" fill="url(#accentEmerald)"/><text x="1046" y="300" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#f8fafc">2.22 MB</text><text x="1136" y="300" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#34d399">1.0%</text>
+
+    <!-- Bottom exact memory verification strip -->
+    <rect x="34" y="334" width="1132" height="38" rx="10" fill="#131c31" stroke="#334155" stroke-width="1"/>
+    <rect x="34" y="343" width="4" height="20" rx="2" fill="#f43f5e"/>
+    <text x="52" y="357" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#e2e8f0">Exact Matrix Memory Proof:</text>
+    <text x="234" y="357" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#fda4af">4,806 &#xD7; 4,806 &#xD7; 8 bytes (float64) = 184,781,088 B</text>
+    <text x="646" y="357" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#94a3b8">+ 164 B pickle header =</text>
+    <text x="836" y="357" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#34d399">184,781,252 B (exact LFS size &#x2713;)</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="390.5" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+</svg>

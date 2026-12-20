@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 385" width="1200" height="385" role="img" aria-label="Verified Model Outputs and Cosine Similarity Scores">
+  <title>Verified Model Outputs and Cosine Similarity Scores</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1b1433"/>
+    </linearGradient>
+    <linearGradient id="accentCrimson" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="accentWarm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="55%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="accentSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="accentEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="accentIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="glowCrimson" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="383.5" rx="18"/>
+    </clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="385" fill="url(#bgGrad)"/>
+    
+    <circle cx="170" cy="300" r="210" fill="url(#glowCrimson)"/>
+    <circle cx="1010" cy="90" r="210" fill="url(#glowIndigo)"/>
+
+    <!-- Header -->
+    <text x="40" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">Verified Model Outputs &amp; Similarity Scores</text>
+    <text x="40" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94a3b8">Exact stdout &amp; execute_result values captured from Recommanded_system.ipynb (no synthetic metrics)</text>
+
+    <!-- Left Card -->
+    <rect x="34" y="80" width="576" height="278" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#263348" stroke-width="1.2"/>
+    <text x="54" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" letter-spacing="1.0" fill="#cbd5e1">TOP-5 COSINE SIMILARITY  &#xB7;  QUERY: AVATAR (INDEX 0)</text>
+    <text x="54" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" fill="#64748b">Titles withheld (movie_dict.pkl stored in Git LFS) &#xB7; exact cell 53 output</text>
+    <line x1="200" y1="122" x2="200" y2="332" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/><text x="200" y="348" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#64748b">0.00</text><line x1="300" y1="122" x2="300" y2="332" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/><text x="300" y="348" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#64748b">0.10</text><line x1="400" y1="122" x2="400" y2="332" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/><text x="400" y="348" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#64748b">0.20</text><line x1="500" y1="122" x2="500" y2="332" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/><text x="500" y="348" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#64748b">0.30</text>
+    <text x="64" y="150" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#fbbf24">#1</text><text x="190" y="150" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Movie Index 1214</text><rect x="200" y="134" width="350" height="24" rx="8" fill="#1e293b"/><rect x="200" y="134" width="286" height="24" rx="8" fill="url(#accentWarm)"/><text x="496" y="150" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#f8fafc">0.2868</text><text x="64" y="190" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#fbbf24">#2</text><text x="190" y="190" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Movie Index 2405</text><rect x="200" y="174" width="350" height="24" rx="8" fill="#1e293b"/><rect x="200" y="174" width="269" height="24" rx="8" fill="url(#accentCrimson)"/><text x="479" y="190" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#f8fafc">0.2690</text><text x="64" y="230" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#fbbf24">#3</text><text x="190" y="230" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Movie Index 3728</text><rect x="200" y="214" width="350" height="24" rx="8" fill="#1e293b"/><rect x="200" y="214" width="260" height="24" rx="8" fill="url(#accentIndigo)"/><text x="470" y="230" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#f8fafc">0.2605</text><text x="64" y="270" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#fbbf24">#4</text><text x="190" y="270" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Movie Index 507</text><rect x="200" y="254" width="350" height="24" rx="8" fill="#1e293b"/><rect x="200" y="254" width="255" height="24" rx="8" fill="url(#accentSky)"/><text x="465" y="270" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#f8fafc">0.2556</text><text x="64" y="310" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#fbbf24">#5</text><text x="190" y="310" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Movie Index 539</text><rect x="200" y="294" width="350" height="24" rx="8" fill="#1e293b"/><rect x="200" y="294" width="250" height="24" rx="8" fill="url(#accentEmerald)"/><text x="460" y="310" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#f8fafc">0.2504</text>
+
+    <!-- Right Card -->
+    <rect x="632" y="80" width="534" height="278" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#263348" stroke-width="1.2"/>
+    <text x="652" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" letter-spacing="1.0" fill="#cbd5e1">SAMPLE OUTPUT  &#xB7;  recommend(&apos;Batman Begins&apos;)</text>
+    <text x="652" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" fill="#64748b">Exact cell 55 stdout &#xB7; duplicate title motivates roadmap fix</text>
+    <rect x="652" y="130" width="494" height="33" rx="9" fill="#131c31" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/><rect x="660" y="136" width="32" height="21" rx="6" fill="#34d399" fill-opacity="0.18"/><text x="676" y="150" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="800" fill="#34d399">01</text><text x="706" y="151" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">The Dark Knight</text><rect x="1064" y="137" width="72" height="19" rx="9.5" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.6" stroke-width="0.9"/><text x="1100.0" y="150" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.7" fill="#34d399">MATCH</text><rect x="652" y="171" width="494" height="33" rx="9" fill="#131c31" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/><rect x="660" y="177" width="32" height="21" rx="6" fill="#38bdf8" fill-opacity="0.18"/><text x="676" y="191" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="800" fill="#38bdf8">02</text><text x="706" y="192" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">Batman</text><rect x="1064" y="178" width="72" height="19" rx="9.5" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="0.9"/><text x="1100.0" y="191" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.7" fill="#38bdf8">MATCH</text><rect x="652" y="212" width="494" height="33" rx="9" fill="#131c31" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1"/><rect x="660" y="218" width="32" height="21" rx="6" fill="#fbbf24" fill-opacity="0.18"/><text x="676" y="232" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="800" fill="#fbbf24">03</text><text x="706" y="233" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">Batman</text><rect x="1018" y="219" width="118" height="19" rx="9.5" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="0.9"/><text x="1077.0" y="232" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.7" fill="#fbbf24">DUPLICATE TITLE</text><rect x="652" y="253" width="494" height="33" rx="9" fill="#131c31" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/><rect x="660" y="259" width="32" height="21" rx="6" fill="#818cf8" fill-opacity="0.18"/><text x="676" y="273" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="800" fill="#818cf8">04</text><text x="706" y="274" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">The Dark Knight Rises</text><rect x="1064" y="260" width="72" height="19" rx="9.5" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.6" stroke-width="0.9"/><text x="1100.0" y="273" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.7" fill="#818cf8">MATCH</text><rect x="652" y="294" width="494" height="33" rx="9" fill="#131c31" stroke="#fb7185" stroke-opacity="0.45" stroke-width="1"/><rect x="660" y="300" width="32" height="21" rx="6" fill="#fb7185" fill-opacity="0.18"/><text x="676" y="314" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="800" fill="#fb7185">05</text><text x="706" y="315" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">10th &amp; Wolf</text><rect x="1064" y="301" width="72" height="19" rx="9.5" fill="#fb7185" fill-opacity="0.14" stroke="#fb7185" stroke-opacity="0.6" stroke-width="0.9"/><text x="1100.0" y="314" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.7" fill="#fb7185">MATCH</text>
+    <text x="652" y="348" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" fill="#94a3b8">Note: Two TMDB entries share the title &quot;Batman&quot; &#x2014; tracked under Future Improvements.</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="383.5" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+</svg>
