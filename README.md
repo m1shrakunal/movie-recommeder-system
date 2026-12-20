@@ -255,50 +255,29 @@ All values below are captured **directly from the saved outputs in `Recommanded_
   <img src="./assets/similarity_results.svg" alt="Verified Model Outputs and Cosine Similarity Scores" width="100%" />
 </div>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">📐 Top-5 Similarity Scores — <code>Avatar</code> (Index <code>0</code>)</h4>
-      <table width="100%">
-        <thead>
-          <tr>
-            <th align="center">Rank</th>
-            <th align="left">Movie Index</th>
-            <th align="right">Cosine Score</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td align="center">🥇</td><td><code>Index 1214</code></td><td align="right"><b><code>0.2868</code></b></td></tr>
-          <tr><td align="center">🥈</td><td><code>Index 2405</code></td><td align="right"><code>0.2690</code></td></tr>
-          <tr><td align="center">🥉</td><td><code>Index 3728</code></td><td align="right"><code>0.2605</code></td></tr>
-          <tr><td align="center"><code>#4</code></td><td><code>Index 507</code></td><td align="right"><code>0.2556</code></td></tr>
-          <tr><td align="center"><code>#5</code></td><td><code>Index 539</code></td><td align="right"><code>0.2504</code></td></tr>
-        </tbody>
-      </table>
-      <sub><i>Source: notebook cell 53. Titles require checking out <code>movie_dict.pkl</code> via Git LFS.</i></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="center">🎬 Sample Output — <code>recommend('Batman Begins')</code></h4>
-      <table width="100%">
-        <thead>
-          <tr>
-            <th align="center">Rank</th>
-            <th align="left">Recommended Title</th>
-            <th align="center">Note</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td align="center">🥇</td><td><b>The Dark Knight</b></td><td align="center">✅ Match</td></tr>
-          <tr><td align="center">🥈</td><td><b>Batman</b></td><td align="center">✅ Match</td></tr>
-          <tr><td align="center">🥉</td><td><b>Batman</b></td><td align="center">⚠️ Duplicate</td></tr>
-          <tr><td align="center"><code>#4</code></td><td><b>The Dark Knight Rises</b></td><td align="center">✅ Match</td></tr>
-          <tr><td align="center"><code>#5</code></td><td><b>10th &amp; Wolf</b></td><td align="center">✅ Match</td></tr>
-        </tbody>
-      </table>
-      <sub><i>Source: notebook cell 55. Duplicate <code>Batman</code> title motivates the deduplication roadmap item.</i></sub>
-    </td>
-  </tr>
-</table>
+#### 📐 Top-5 Similarity Scores — `Avatar` (Index `0`)
+
+| Rank | Movie Index | Cosine Similarity Score | Relative Strength |
+| :---: | :--- | ---: | :--- |
+| 🥇 | `Index 1214` | **`0.2868`** | `████████████████████` |
+| 🥈 | `Index 2405` | `0.2690` | `███████████████████░` |
+| 🥉 | `Index 3728` | `0.2605` | `██████████████████░░` |
+| `#4` | `Index 507` | `0.2556` | `██████████████████░░` |
+| `#5` | `Index 539` | `0.2504` | `█████████████████░░░` |
+
+<sub><i>Source: <code>Recommanded_system.ipynb</code> cell 53. Titles require checking out <code>movie_dict.pkl</code> via Git LFS.</i></sub>
+
+#### 🎬 Sample Output — `recommend('Batman Begins')`
+
+| Rank | Recommended Title | Status |
+| :---: | :--- | :---: |
+| 🥇 | **The Dark Knight** | ✅ Match |
+| 🥈 | **Batman** | ✅ Match |
+| 🥉 | **Batman** | ⚠️ Duplicate Title |
+| `#4` | **The Dark Knight Rises** | ✅ Match |
+| `#5` | **10th & Wolf** | ✅ Match |
+
+<sub><i>Source: <code>Recommanded_system.ipynb</code> cell 55. Duplicate <code>Batman</code> title motivates the deduplication roadmap item.</i></sub>
 
 ---
 
